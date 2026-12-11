@@ -1,6 +1,7 @@
 import SwiftUI
 import WebKit
 import Network
+import UIKit
 
 private enum TeamColors {
     static let orange = Color(red: 238.0 / 255.0, green: 76.0 / 255.0, blue: 35.0 / 255.0)
