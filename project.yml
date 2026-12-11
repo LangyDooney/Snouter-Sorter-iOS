@@ -1,0 +1,20 @@
+name: SnouterSorter
+options:
+  bundleIdPrefix: org.explodingbacon
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  SnouterSorter:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.explodingbacon.snouter.ios
+        PRODUCT_NAME: SnouterSorter
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Snouter Sorter
+        INFOPLIST_KEY_UIUserInterfaceStyle: Light
