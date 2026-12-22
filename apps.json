@@ -1,0 +1,29 @@
+{
+  "name": "Snouter Sorter",
+  "identifier": "org.explodingbacon.snouter.source",
+  "sourceURL": "https://raw.githubusercontent.com/LangyDooney/Snouter-Sorter-iOS/main/apps.json",
+  "apps": [
+    {
+      "name": "Snouter Sorter",
+      "bundleIdentifier": "org.explodingbacon.snouter.ios",
+      "developerName": "FRC Team 1902 Exploding Bacon",
+      "subtitle": "Electrical inventory companion",
+      "localizedDescription": "Snouter Sorter helps FRC Team 1902 Exploding Bacon keep track of electrical inventory. This iOS companion wraps the team's Snouter Sorter website.",
+      "iconURL": "https://raw.githubusercontent.com/LangyDooney/Snouter-Sorter-iOS/main/Assets/AppIcon.svg",
+      "tintColor": "#EE4C23",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-12T19:29:22Z",
+          "downloadURL": "https://github.com/LangyDooney/Snouter-Sorter-iOS/releases/download/1.0/SnouterSorter-unsigned.ipa",
+          "size": 150503,
+          "minOSVersion": "15.0",
+          "sha256": "47a26a654f79cc322229c3f50cdafa6a63a7b096d7e2e08390eb984f2f5522b8"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
